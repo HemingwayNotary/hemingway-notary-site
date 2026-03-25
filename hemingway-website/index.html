@@ -1,0 +1,1410 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hemingway Notary | Mobile & Remote Online Notary Services</title>
+  <meta name="description" content="Hemingway Notary provides professional mobile and Remote Online Notary services in Palmerton, Bethlehem, Allentown, and surrounding Pennsylvania areas." />
+  <meta name="keywords" content="Hemingway Notary, mobile notary, remote online notary, RON, Palmerton notary, Bethlehem notary, Allentown notary, loan signing agent" />
+  <meta name="theme-color" content="#5f2392" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700;900&family=Playfair+Display:wght@700;800&family=Great+Vibes&display=swap" rel="stylesheet">
+
+  <style>
+    :root{
+      --primary:#5f2392;
+      --primary-dark:#43176a;
+      --accent:#b88752;
+      --accent-dark:#94693b;
+      --sky:#3498db;
+      --text:#2d3140;
+      --muted:#667085;
+      --white:#ffffff;
+      --soft:#faf7ff;
+      --soft-2:#fffaf3;
+      --border:rgba(95,35,146,.10);
+      --shadow:0 18px 45px rgba(35,18,58,.12);
+      --radius:24px;
+      --max:1180px;
+    }
+
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{
+      margin:0;
+      font-family:'Lato',Arial,sans-serif;
+      color:var(--text);
+      line-height:1.7;
+      background:
+        radial-gradient(circle at top left, rgba(95,35,146,.10), transparent 24%),
+        radial-gradient(circle at top right, rgba(52,152,219,.08), transparent 20%),
+        linear-gradient(180deg, #f5f0fb 0%, #f8fbff 42%, #fffaf2 100%);
+    }
+
+    img{max-width:100%;display:block}
+    a{text-decoration:none;color:inherit}
+    .container{width:min(calc(100% - 32px), var(--max)); margin:0 auto}
+    .glass{
+      background:rgba(255,255,255,.84);
+      backdrop-filter:blur(10px);
+      border:1px solid rgba(255,255,255,.78);
+      box-shadow:var(--shadow);
+    }
+
+    .topbar{
+      background:linear-gradient(90deg,var(--primary-dark),var(--primary));
+      color:#fff;
+      font-size:.95rem;
+    }
+    .topbar .container{
+      display:flex;
+      justify-content:space-between;
+      gap:14px;
+      padding:10px 0;
+      flex-wrap:wrap;
+    }
+
+    header{
+      position:sticky;
+      top:0;
+      z-index:1000;
+      background:rgba(255,255,255,.85);
+      backdrop-filter:blur(12px);
+      border-bottom:1px solid var(--border);
+    }
+    .nav{
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      gap:20px;
+      padding:14px 0;
+      flex-wrap:wrap;
+    }
+    .brand h1{
+      margin:0;
+      font-family:'Playfair Display',serif;
+      color:var(--primary);
+      font-size:1.85rem;
+      line-height:1.05;
+    }
+    .brand p{
+      margin:2px 0 0;
+      font-family:'Great Vibes',cursive;
+      color:var(--accent-dark);
+      font-size:1.2rem;
+    }
+    nav ul{
+      display:flex;
+      gap:18px;
+      list-style:none;
+      margin:0;
+      padding:0;
+      flex-wrap:wrap;
+      align-items:center;
+    }
+    nav a{
+      font-weight:800;
+      color:#3b3251;
+    }
+    nav a:hover{color:var(--primary)}
+    .nav-btn{
+      padding:11px 18px;
+      border-radius:999px;
+      color:#fff;
+      background:linear-gradient(135deg,var(--primary),var(--accent));
+      box-shadow:0 10px 24px rgba(95,35,146,.22);
+    }
+
+    .hero-wrap{padding:42px 0 24px}
+    .hero{
+      position:relative;
+      overflow:hidden;
+      min-height:650px;
+      border-radius:34px;
+      display:flex;
+      align-items:center;
+      color:#fff;
+      background:
+        linear-gradient(135deg, rgba(25,15,38,.85), rgba(95,35,146,.78) 46%, rgba(184,135,82,.55)),
+        url('notary.jpg') center/cover no-repeat;
+    }
+    .hero::before{
+      content:"";
+      position:absolute;
+      inset:0;
+      background:
+        radial-gradient(circle at 85% 20%, rgba(255,255,255,.16), transparent 16%),
+        radial-gradient(circle at 94% 55%, rgba(255,255,255,.12), transparent 12%);
+    }
+    .hero-content{
+      position:relative;
+      z-index:1;
+      width:min(100%, 740px);
+      padding:64px 36px;
+    }
+    .eyebrow{
+      display:inline-block;
+      margin-bottom:18px;
+      padding:8px 14px;
+      border-radius:999px;
+      border:1px solid rgba(255,255,255,.18);
+      background:rgba(255,255,255,.10);
+      font-weight:800;
+    }
+    .hero h2{
+      margin:0 0 14px;
+      font-family:'Playfair Display',serif;
+      font-size:clamp(2.5rem, 5vw, 4.8rem);
+      line-height:1.03;
+    }
+    .hero p{
+      margin:0 0 14px;
+      font-size:1.08rem;
+      color:rgba(255,255,255,.95);
+    }
+    .hero-actions,.inline-actions{
+      display:flex;
+      flex-wrap:wrap;
+      gap:12px;
+      margin-top:24px;
+    }
+    .btn{
+      display:inline-flex;
+      align-items:center;
+      justify-content:center;
+      gap:8px;
+      padding:14px 22px;
+      border-radius:14px;
+      font-weight:900;
+      transition:transform .18s ease, box-shadow .18s ease;
+    }
+    .btn:hover{
+      transform:translateY(-2px);
+      box-shadow:0 12px 24px rgba(0,0,0,.15);
+    }
+    .btn-light{background:#fff;color:var(--primary)}
+    .btn-outline{
+      background:rgba(255,255,255,.10);
+      color:#fff;
+      border:1px solid rgba(255,255,255,.18);
+    }
+    .hero-badges{
+      display:flex;
+      flex-wrap:wrap;
+      gap:10px;
+      margin-top:20px;
+    }
+    .hero-badges span{
+      padding:10px 14px;
+      border-radius:999px;
+      background:rgba(255,255,255,.10);
+      border:1px solid rgba(255,255,255,.14);
+      font-weight:800;
+      font-size:.95rem;
+    }
+
+    .stats{margin-top:-36px; position:relative; z-index:2}
+    .stats-grid{
+      display:grid;
+      grid-template-columns:repeat(5,1fr);
+      gap:16px;
+    }
+    .stat{
+      padding:22px 16px;
+      text-align:center;
+      border-radius:22px;
+    }
+    .stat strong{
+      display:block;
+      color:var(--primary);
+      font-size:1.55rem;
+      margin-bottom:4px;
+    }
+    .stat span{
+      color:var(--muted);
+      font-weight:800;
+      font-size:.94rem;
+    }
+
+    section{
+  padding:78px 0 0;
+  position:relative;
+  z-index:1;
+}
+    .section-title{
+      text-align:center;
+      margin-bottom:28px;
+    }
+    .section-title h3{
+      margin:0 0 10px;
+      font-family:'Playfair Display',serif;
+      color:var(--primary);
+      font-size:clamp(2rem,4vw,3rem);
+    }
+    .section-title p{
+      max-width:760px;
+      margin:0 auto;
+      color:var(--muted);
+      font-size:1.04rem;
+    }
+
+    .about-grid{
+      display:grid;
+      grid-template-columns:330px 1fr;
+      gap:30px;
+      align-items:center;
+    }
+    .profile-card{
+      border-radius:24px;
+      padding:20px;
+      background:linear-gradient(180deg,#fff,#f8f2fd);
+      border:1px solid var(--border);
+      text-align:center;
+    }
+    .profile-card .main-photo{
+      width:100%;
+      aspect-ratio:1/1;
+      object-fit:cover;
+      border-radius:20px;
+      margin-bottom:16px;
+      box-shadow:0 14px 28px rgba(95,35,146,.12);
+    }
+    .profile-card .seal{
+      width:120px;
+      margin:14px auto 0;
+      border-radius:14px;
+      border:2px solid rgba(95,35,146,.10);
+      padding:6px;
+      background:#fff;
+    }
+    .about-copy h4{
+      margin:0 0 12px;
+      font-size:1.55rem;
+      color:#37254d;
+    }
+    .about-copy p{margin:0 0 14px}
+    .badge-grid{
+      display:grid;
+      grid-template-columns:repeat(3,minmax(0,1fr));
+      gap:12px;
+      margin-top:18px;
+    }
+    .badge{
+      padding:14px 16px;
+      border-radius:16px;
+      border:1px solid var(--border);
+      background:linear-gradient(180deg,#fff,#faf7ff);
+      font-weight:800;
+      color:#4a3a61;
+    }
+
+    .services-grid{
+      display:grid;
+      grid-template-columns:repeat(3,1fr);
+      gap:18px;
+    }
+    .service-card{
+      padding:26px;
+      border-radius:20px;
+      background:linear-gradient(180deg,#fff,#fbfcff);
+      border:1px solid rgba(52,152,219,.08);
+      box-shadow:0 10px 24px rgba(42,67,101,.08);
+    }
+    .service-card h4{
+      margin:0 0 10px;
+      color:var(--primary);
+      font-size:1.2rem;
+    }
+    .service-card p{
+      margin:0;
+      color:#556070;
+    }
+
+    .ron-grid,.contact-grid,.service-area-grid,.booking-grid{
+      display:grid;
+      grid-template-columns:1fr 1fr;
+      gap:24px;
+    }
+    .ron-card,.steps-card,.area-list,.map-card,.contact-card,.form-card,.booking-card,.calendar-card{
+      padding:28px;
+      border-radius:22px;
+      background:linear-gradient(180deg,#fff,#fcfbff);
+      border:1px solid var(--border);
+    }
+
+    .steps{
+      display:grid;
+      gap:14px;
+      margin-top:16px;
+    }
+    .step{
+      display:flex;
+      gap:12px;
+      align-items:flex-start;
+      padding:14px;
+      border-radius:16px;
+      background:#f8f3fd;
+    }
+    .step-num{
+      flex:0 0 38px;
+      height:38px;
+      border-radius:12px;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      background:linear-gradient(135deg,var(--primary),var(--accent));
+      color:#fff;
+      font-weight:900;
+    }
+
+    .area-list ul{
+      list-style:none;
+      padding:0;
+      margin:18px 0 0;
+      display:grid;
+      grid-template-columns:repeat(2,1fr);
+      gap:12px;
+    }
+    .area-list li{
+      padding:12px 14px;
+      border-radius:14px;
+      background:#f6f1fb;
+      font-weight:800;
+      color:#4c3d62;
+    }
+    .map-frame{
+      width:100%;
+      min-height:340px;
+      height:100%;
+      border:0;
+      border-radius:16px;
+    }
+
+    .calendar-frame{
+      width:100%;
+      min-height:760px;
+      border:0;
+      border-radius:18px;
+      background:#fff;
+    }
+
+    .contact-list{
+      display:grid;
+      gap:14px;
+      margin-top:18px;
+    }
+    .contact-item{
+      padding:15px 16px;
+      border-radius:16px;
+      background:#f6f2fc;
+      color:#46395b;
+      font-weight:800;
+    }
+
+    form{display:grid; gap:14px}
+    .field-row{
+      display:grid;
+      grid-template-columns:1fr 1fr;
+      gap:14px;
+    }
+    input,textarea,select{
+      width:100%;
+      padding:15px 16px;
+      border-radius:14px;
+      border:1px solid rgba(95,35,146,.12);
+      background:#fff;
+      font:inherit;
+      outline:none;
+    }
+    input:focus,textarea:focus,select:focus{
+      border-color:var(--sky);
+      box-shadow:0 0 0 4px rgba(52,152,219,.10);
+    }
+    textarea{
+      resize:vertical;
+      min-height:150px;
+    }
+    button{border:none; cursor:pointer}
+
+    .cta{
+      padding:36px;
+      border-radius:28px;
+      color:#fff;
+      text-align:center;
+      background:linear-gradient(135deg,var(--primary),#7b33ba,var(--accent));
+      box-shadow:0 20px 42px rgba(95,35,146,.18);
+    }
+    .cta h3{
+      margin:0 0 10px;
+      color:#fff;
+      font-family:'Playfair Display',serif;
+      font-size:clamp(2rem,4vw,3rem);
+    }
+    .cta p{
+      max-width:760px;
+      margin:0 auto 20px;
+      color:rgba(255,255,255,.95);
+    }
+
+    .disclaimer{
+      padding:24px;
+      border-radius:18px;
+      background:linear-gradient(180deg,#fff9f9,#fff);
+      border:1px solid rgba(160,72,72,.10);
+      color:#5f566d;
+      font-size:.98rem;
+    }
+
+    footer{
+      margin-top:78px;
+      background:#22142f;
+      color:#fff;
+      padding:34px 0;
+    }
+    .footer-grid{
+      display:flex;
+      justify-content:space-between;
+      gap:16px;
+      align-items:center;
+      flex-wrap:wrap;
+    }
+    .footer-grid h4{
+      margin:0 0 5px;
+      font-family:'Playfair Display',serif;
+      font-size:1.4rem;
+    }
+    .footer-grid p{margin:0; color:rgba(255,255,255,.82)}
+    .footer-links{
+      display:flex;
+      gap:16px;
+      flex-wrap:wrap;
+    }
+    .footer-links a{font-weight:800}
+    .footer-links a:hover{color:#e8d6ff}
+
+    @media (max-width: 1020px){
+      .stats-grid,.services-grid,.about-grid,.ron-grid,.contact-grid,.service-area-grid,.booking-grid{
+        grid-template-columns:1fr;
+      }
+      .badge-grid,.field-row,.area-list ul{
+        grid-template-columns:1fr;
+      }
+      .stats-grid{
+        grid-template-columns:repeat(2,1fr);
+      }
+    }
+
+    @media (max-width: 680px){
+      .nav{justify-content:center}
+      nav ul{justify-content:center}
+      .hero{min-height:auto}
+      .hero-content{padding:44px 22px}
+      .hero-actions,.hero-badges,.inline-actions{flex-direction:column}
+      .btn,.nav-btn{width:100%}
+      .topbar .container{flex-direction:column;text-align:center;align-items:center}
+      .section-card,.ron-card,.steps-card,.area-list,.map-card,.contact-card,.form-card,.booking-card,.calendar-card{padding:22px}
+      .stats-grid{grid-template-columns:1fr}
+      .calendar-frame{min-height:700px}
+    }
+  </style>
+</head>
+<body>
+
+  <div class="topbar">
+    <div class="container">
+      <span>Certified • Bonded • Insured • Mobile + Remote Online Notary</span>
+      <span>Serving Stroudsburg and surrounding areas</span>
+    </div>
+  </div>
+
+  <header>
+    <div class="container nav">
+      <div class="brand">
+        <h1>Hemingway Notary</h1>
+        <p>Signed and Sealed, The Hemingway</p>
+      </div>
+
+      <nav aria-label="Main Navigation">
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#ron">Online Notary</a></li>
+          <li><a href="#book">Book</a></li>
+          <li><a href="#contact">Contact</a></li>
+          <li><a class="nav-btn" href="https://calendly.com/hemingwaynotaries" target="_blank" rel="noopener noreferrer">Book Now</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="hero-wrap container">
+      <section class="hero glass" aria-label="Hero">
+        <div class="hero-content">
+          <span class="eyebrow">Mobile Notary + Remote Online Notary</span>
+          <h2>Need a Notary Today? We Come to You or Meet Online in Minutes</h2>
+          <p>
+            Hemingway Notary delivers dependable mobile and remote online notarization services
+            with professionalism, accuracy, and care.
+          </p>
+          <p>
+            Whether you need a home visit, hospital appointment, business notarization,
+            or secure online session, we make the process smooth from start to finish.
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn btn-light" href="#" onclick="handleMobileClick(event)">
+  🚗 Book Mobile Notary
+</a>
+            <a class="btn btn-outline" href="sms:+15708440014">💬 Text for Availability</a>
+            <a class="btn btn-outline" href="https://calendly.com/hemingwaynotaries" target="_blank" rel="noopener noreferrer">💻 Book Remote Online Notary</a>
+            <a class="btn btn-outline" href="#contact">✉️ Request Appointment</a>
+          </div>
+
+          <div class="hero-badges">
+            <span>Same-Day Availability</span>
+            <span>Mobile Appointments</span>
+            <span>Secure Online Sessions</span>
+            <span>Loan Signing Support</span>
+          </div>
+        </div>
+      </section>
+    </div>
+<section id="weather" class="container" style="margin-top:40px;">
+
+  <div class="section-card glass">
+
+    <div class="section-title">
+      <h3>Live Weather Smart Booking</h3>
+      <p>Real-time conditions help guide your appointment type.</p>
+    </div>
+
+    <div id="weatherBox" style="
+      max-width:800px;
+      margin:auto;
+      padding:30px;
+      border-radius:24px;
+      text-align:center;
+      color:white;
+      background:linear-gradient(135deg,#2c1a47,#5f2392,#b88752);
+box-shadow:0 25px 60px rgba(0,0,0,.25);
+    ">
+
+      <div style="font-size:50px" id="weatherIcon">⏳</div>
+      <h2 id="temp">Loading...</h2>
+      <p id="desc"></p>
+      <p id="advice" style="font-weight:800;margin-top:10px;"></p>
+
+      <div style="display:flex;gap:12px;justify-content:center;margin-top:15px;flex-wrap:wrap;">
+
+  <a id="primaryBtn"
+     class="btn btn-light"
+     href="#"
+     target="_blank">
+     Loading...
+  </a>
+
+  <a id="secondaryBtn"
+     class="btn btn-outline"
+     href="#"
+     target="_blank">
+     Loading...
+  </a>
+
+</div>
+
+<div id="depositWrap" style="margin-top:12px;"></div>
+
+      <!-- FORECAST -->
+      <div id="forecast" style="
+        margin-top:25px;
+        display:flex;
+        gap:12px;
+        overflow-x:auto;
+        padding-bottom:10px;
+        scroll-snap-type:x mandatory;
+        -webkit-overflow-scrolling:touch;
+      "></div>
+
+    </div>
+
+  </div>
+
+</section>
+
+<div class="stats container">
+  <div class="stats-grid">
+        <div class="stat glass"><strong>Mobile</strong><span>We travel to you</span></div>
+        <div class="stat glass"><strong>RON</strong><span>Online notarization</span></div>
+        <div class="stat glass"><strong>Certified</strong><span>Professional service</span></div>
+        <div class="stat glass"><strong>Bonded</strong><span>Trusted protection</span></div>
+        <div class="stat glass"><strong>Insured</strong><span>Peace of mind</span></div>
+      </div>
+    </div>
+
+    <section id="about" class="container">
+      <div class="section-card glass">
+        <div class="section-title">
+          <h3>About Hemingway Notary</h3>
+          <p>Professional notary service built on integrity, trust, convenience, and personalized care.</p>
+        </div>
+
+        <div class="about-grid">
+          <div class="profile-card">
+            <img src="notary.jpg" alt="Antiqua Hemingway, Notary" class="main-photo">
+            <h4 style="margin:0;color:#3a2850;">Antiqua Hemingway</h4>
+            <p style="margin:6px 0 0;color:#7a6d8f;font-weight:700;">Notary Services Professional</p>
+            <img src="naa-seal.png"> alt="NAA Seal" class="seal">
+          </div>
+
+          <div class="about-copy">
+            <h4>Trusted, Professional, and Convenient</h4>
+            <p>
+              Hemingway Notary is an insured, certified, and bonded professional notary signing service
+              committed to dependable support with accuracy and care.
+            </p>
+            <p>
+              We assist individuals, families, and businesses with general notarizations, mobile appointments,
+              loan signings, and Remote Online Notary services for clients who need secure digital convenience.
+            </p>
+            <p>
+              We proudly serve homes, hospitals, schools, workplaces, financial institutions,
+              correctional institutions, and other approved meeting locations throughout Pennsylvania.
+            </p>
+
+            <div class="badge-grid">
+              <div class="badge">✔ Certified Notary Public</div>
+              <div class="badge">✔ Bonded & Insured</div>
+              <div class="badge">✔ Mobile Notary Services</div>
+              <div class="badge">✔ Loan Signing Support</div>
+              <div class="badge">✔ Remote Online Notary</div>
+              <div class="badge">✔ Professional Scheduling</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="services" class="container">
+      <div class="section-card glass">
+        <div class="section-title">
+          <h3>Our Services</h3>
+          <p>Professional notarization and support for personal, legal, real estate, and business documents.</p>
+        </div>
+
+        <div class="services-grid">
+          <div class="service-card">
+            <h4>General Notarizations</h4>
+            <p>Support for affidavits, acknowledgments, jurats, sworn statements, and common notarial acts.</p>
+          </div>
+          <div class="service-card">
+            <h4>Mobile Notary Services</h4>
+            <p>Convenient travel appointments for homes, workplaces, facilities, and approved meeting locations.</p>
+          </div>
+          <div class="service-card">
+            <h4>Remote Online Notary (RON)</h4>
+            <p>Secure online notarization using live audio-visual technology so clients can meet remotely.</p>
+          </div>
+          <div class="service-card">
+            <h4>Real Estate & Loan Signings</h4>
+            <p>Professional support for refinance packages, mortgage documents, and real estate signings.</p>
+          </div>
+          <div class="service-card">
+            <h4>Medical Directive</h4>
+            <p>Careful and respectful service for estate planning, authorizations, and important legal paperwork.</p>
+          </div>
+          <div class="service-card">
+            <h4>Print, Scan & Fax Support</h4>
+            <p>Additional convenience services available in black and white for qualifying appointments.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="ron" class="container">
+      <div class="section-card glass">
+        <div class="section-title">
+          <h3>Remote Online Notary</h3>
+          <p>Modern, secure notarization for clients who need convenience without meeting in person.</p>
+        </div>
+
+        <div class="ron-grid">
+          <div class="ron-card">
+            <h4 style="margin-top:0;color:var(--primary);font-size:1.4rem;">How Online Notarization Works</h4>
+            <p>
+              Our Remote Online Notary service allows clients to complete notarizations securely through
+              approved audio-visual technology. This option is ideal for busy professionals, out-of-town
+              clients, and anyone who prefers a convenient online process.
+            </p>
+            <p>
+              Clients can upload documents, confirm identity requirements, schedule a session, and complete
+              qualifying notarizations from a computer or smartphone.
+            </p>
+            <div class="inline-actions">
+              <a class="btn" style="background:linear-gradient(135deg,var(--primary),var(--accent));color:#fff;" href="https://calendly.com/hemingwaynotaries" target="_blank" rel="noopener noreferrer">Book Consultation</a>
+              <a class="btn" style="background:#f5effb;color:var(--primary);" href="#contact">Ask a Question</a>
+            </div>
+          </div>
+
+          <div class="steps-card">
+            <h4 style="margin-top:0;color:var(--primary);font-size:1.4rem;">Simple 4-Step Process</h4>
+            <div class="steps">
+              <div class="step"><div class="step-num">1</div><div><strong>Schedule</strong><br>Choose a convenient appointment time.</div></div>
+              <div class="step"><div class="step-num">2</div><div><strong>Upload</strong><br>Send qualifying documents before the session.</div></div>
+              <div class="step"><div class="step-num">3</div><div><strong>Verify</strong><br>Complete identity verification requirements.</div></div>
+              <div class="step"><div class="step-num">4</div><div><strong>Meet Online</strong><br>Join the live session and complete notarization securely.</div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    
+
+<section id="fees" class="container">
+  <div class="section-card glass">
+
+    <div class="section-title">
+      <h3>Notary Fees</h3>
+      <p>Transparent pricing based on Pennsylvania state notary regulations and service requirements.</p>
+    </div>
+
+    <div class="service-area-grid">
+
+      <div class="area-list">
+        <h4 style="margin-top:0;color:var(--primary);">PA State Notary Fees</h4>
+
+        <ul>
+          <li>Acknowledgement – $5, $2 per additional signature</li>
+          <li>Taking Oath / Affirmation – $5</li>
+          <li>Affidavits – $5</li>
+          <li>Certificates – $5 per certified copy</li>
+          <li>Protests (per page) – $3</li>
+          <li>Depositions (per page) – $3</li>
+        </ul>
+
+      </div>
+
+      <div class="area-list">
+  <h4 style="margin-top:0;color:var(--primary);">Administrative & Travel Fees</h4>
+
+  <ul>
+    <li>Administrative Fee – $30</li>
+    <li>Non-Notary Witness – $25</li>
+    <li>Courier Fee – $30 for documents notarized by us, $10 for documents not notarized by us. No charge on signings over $100.</li>
+    <li>Cancellation Fee – Agreed upon fee minus any stamp fees</li>
+  </ul>
+
+  <div style="
+  margin-top:18px;
+  padding:18px;
+  border-radius:16px;
+  background:#fff4e8;
+  border:1px solid rgba(184,135,82,.25);
+  text-align:center;
+">
+
+  <p style="
+    margin:0 0 12px;
+    font-weight:900;
+    color:#7a4e1d;
+  ">
+    ⚠️ Travel Fee Policy: A $20 deposit is required for mobile appointments.<br>
+    The remaining balance must be paid before documents are notarized.
+  </p>
+
+  <a class="btn"
+   style="background:#635bff;color:#fff;"
+   href="https://buy.stripe.com/4gMaEQ47o6pqdXRfgrg3600?paid=true"
+   target="_blank">
+   💳 Pay Deposit (Required for Booking)
+</a>
+
+
+</div>
+
+    </div>
+
+  </div>
+</section>
+
+
+<section id="payments" class="container">
+  <div class="section-card glass">
+
+    <div class="section-title">
+      <h3>Accepted Payment Methods</h3>
+      <p>For convenience, Hemingway Notary accepts the following payment methods.</p>
+    </div>
+
+    <div class="services-grid">
+
+      
+<div class="service-card">
+  <h4>💵 Cash</h4>
+  <p>Cash payments are accepted at the time of your appointment.</p>
+  <p style="margin-top:6px;font-weight:700;color:#5f2392;">
+    Please bring the exact amount when paying with cash.
+  </p>
+</div>
+
+
+      
+<div class="service-card">
+  <h4>💳 Secure Online Payments</h4>
+  
+  <p>
+    We accept secure payments via Stripe (Debit & Credit Cards) and Cash App.
+  </p>
+
+  <p style="margin-top:6px;font-weight:700;color:#5f2392;">
+    Powered by Stripe secure checkout
+  </p>
+
+  <a class="btn"
+     style="background:#00C244;color:#fff;margin-top:10px;display:inline-block;"
+     href="https://buy.stripe.com/4gMaEQ47o6pqdXRfgrg3600"
+     target="_blank">
+     💳 Pay Deposit (Cash App or Card)
+  </a>
+
+</div>
+
+
+      <div class="service-card">
+        <h4>✔ Check</h4>
+        <p>Checks are accepted for approved appointments and business clients.</p>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+
+
+
+
+<section id="service-area" class="container">
+  <div class="section-card glass">
+    <div class="section-title">
+      <h3>Service Area</h3>
+      <p>
+        Hemingway Notary proudly provides professional mobile and Remote Online
+        Notary services throughout Stroudsburg and surrounding communities in
+        Monroe County, Pennsylvania.
+      </p>
+    </div>
+
+    <div class="service-area-grid">
+
+      <div class="area-list">
+        <h4 style="margin-top:0;color:var(--primary);">Mobile Notary Coverage</h4>
+
+        <p style="margin:0;color:var(--muted);">
+          We travel to homes, hospitals, workplaces, financial institutions,
+          correctional institutions, and other approved meeting locations
+          throughout the Stroudsburg and Pocono Mountain region.
+        </p>
+
+        <ul>
+          <li>Stroudsburg</li>
+          <li>East Stroudsburg</li>
+          <li>Tannersville</li>
+          <li>Mount Pocono</li>
+          <li>Brodheadsville</li>
+          <li>Delaware Water Gap</li>
+          <li>Pocono Summit</li>
+          <li>Saylorsburg</li>
+          <li>Effort</li>
+          <li>Bangor</li>
+        </ul>
+
+        <p style="margin-top:18px;color:var(--muted);">
+          Mobile travel appointments are available throughout Monroe County
+          and surrounding areas. Travel fees may apply depending on distance
+          and appointment type.
+        </p>
+      </div>
+
+      <div class="map-card">
+        <iframe
+          class="map-frame"
+          src="https://maps.google.com/maps?q=Stroudsburg%20PA&t=&z=11&ie=UTF8&iwloc=&output=embed"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          title="Stroudsburg Pennsylvania service area map">
+        </iframe>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+    <section id="upload" class="container">
+      <div class="section-card glass">
+        <div class="section-title">
+          <h3>Upload Documents Before Appointment</h3>
+        </div>
+
+        <div class="booking-grid">
+
+  <!-- LEFT SIDE -->
+  <div class="booking-card">
+    <h4 style="margin-top:0;color:var(--primary);font-size:1.4rem;">
+      Secure Upload Instructions
+    </h4>
+
+    <p>
+      Clients can send qualifying documents before their mobile or Remote Online Notary appointment.
+      This helps speed up the process and allows time to review what is needed.
+    </p>
+
+    <p>
+    </p>
+
+    <div class="inline-actions">
+      <a class="btn"
+         style="background:linear-gradient(135deg,var(--primary),var(--accent)); color:#fff;"
+         href="mailto:hemingwaynotaries@gmail.com?subject=Document%20Upload%20for%20Appointment">
+        Email Documents
+      </a>
+
+      <a class="btn"
+         style="background:#f5effb;color:var(--primary);"
+         href="#contact">
+        Ask a Question
+      </a>
+    </div>
+  </div> <!-- ✅ CLOSE LEFT SIDE HERE -->
+
+
+  <!-- RIGHT SIDE (THIS WAS YOUR PROBLEM) -->
+  <div class="calendar-card">
+
+    <img src="documents.jpg" alt="Notary Documents"
+         style="
+           width:100%;
+           border-radius:18px;
+           margin-bottom:15px;
+           box-shadow:0 10px 25px rgba(0,0,0,.1);
+         ">
+
+    <div style="text-align:center;">
+      <h4 style="margin:0 0 10px; color:var(--primary);">
+        Prepare Your Documents
+      </h4>
+
+      <p style="margin:0; color:var(--muted);">
+        Have your documents ready before your appointment for a faster and smoother notarization process.
+      </p>
+    </div>
+
+  </div>
+
+</div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <section id="book" class="container">
+      <div class="section-card glass">
+        <div class="section-title">
+          <h3>Book Your Appointment</h3>
+          <p>Clients can schedule directly from your website using your live Calendly link.</p>
+        </div>
+
+        <div class="booking-grid">
+          <div class="booking-card">
+            <h4 style="margin-top:0;color:var(--primary);font-size:1.4rem;">Remote Online Notary Booking</h4>
+            <p>
+              Use the button below or the embedded calendar to book your secure
+              Remote Online Notary appointment.
+            </p>
+            <div class="inline-actions">
+              <a class="btn" style="background:linear-gradient(135deg,var(--primary),var(--accent));color:#fff;" href="https://calendly.com/hemingwaynotaries" target="_blank" rel="noopener noreferrer">Open Booking Page</a>
+              <a class="btn" style="background:#f5effb;color:var(--primary);" href="tel:+15708440014">Call to Schedule</a>
+            </div>
+            <
+          </div>
+
+          <div class="calendar-card">
+            <iframe
+              class="calendar-frame"
+              src="https://calendly.com/hemingwaynotaries/consultation?back=1&month=2026-03"
+              title="Calendly booking calendar"
+              loading="lazy">
+            </iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="container">
+      <div class="cta">
+        <h3>Need a Mobile Notary Appointment?</h3>
+        <p>
+          Call or text for consultaion and booking to schedule professional mobile notary service with Hemingway Notary.
+        </p>
+        <div class="inline-actions" style="justify-content:center;">
+          <a class="btn btn-light" href="tel:+15708440014">Call Now</a>
+          <a class="btn btn-light" href="sms:+15708440014">Send a Text</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="container">
+      <div class="section-card glass">
+        <div class="section-title">
+          <h3>Contact Us</h3>
+          <p>Reach out for availability, travel questions, or appointment scheduling.</p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-card">
+            <h4 style="margin-top:0;color:var(--primary);">Get In Touch</h4>
+            <p style="margin:0;color:var(--muted);">
+              We are here to help with your notarization, mobile signing, and Remote Online Notary needs.
+            </p>
+
+            <div class="contact-list">
+              <div class="contact-item">📞 Phone: <a href="tel:+15708440014">570-844-0014</a></div>
+              <div class="contact-item">✉️ Email: <a href="mailto:hemingwaynotaries@gmail.com">hemingwaynotaries@gmail.com</a></div>
+              <div class="contact-item">💬 Text: <a href="sms:+15708440014">570-844-0014</a></div>
+              <div class="contact-item">📍 Service Area: Stroudsburg and surrounding areas</div>
+            </div>
+          </div>
+
+          <div class="form-card">
+            <form action="https://formsubmit.co/hemingwaynotaries@gmail.com" method="POST">
+              <input type="hidden" name="_subject" value="New Hemingway Notary Website Inquiry">
+              <input type="hidden" name="_captcha" value="false">
+              <input type="hidden" name="_template" value="table">
+
+              <div class="field-row">
+                <input type="text" name="name" placeholder="Your Name" required>
+                <input type="email" name="email" placeholder="Your Email" required>
+              </div>
+
+              <div class="field-row">
+                <input type="tel" name="phone" placeholder="Your Phone Number">
+                <select name="service">
+                  <option value="">Select a Service</option>
+                  <option>General Notarization</option>
+                  <option>Mobile Notary</option>
+                  <option>Remote Online Notary</option>
+                  <option>Loan Signing</option>
+                  <option>Medical Directive</option>
+                  <option>Other</option>
+                </select>
+              </div>
+
+              <textarea name="message" placeholder="Tell us what documents or services you need." required></textarea>
+
+              <button type="submit" class="btn" style="background:linear-gradient(135deg,var(--primary),var(--accent)); color:#fff;">
+                Send Message
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="disclaimer">
+  <strong>Disclaimer:</strong> Hemingway Notary is not an attorney licensed to practice law in the Commonwealth of Pennsylvania and may not draft legal records, give legal advice on legal matters, including immigration, or charge a fee for those activities. If you need legal advice, please contact a licensed attorney.
+  <br><br>
+  Clients must generally be 18 years of age or older. Notarial services for minors are limited and only provided when legally permitted, including emancipated minors or those accompanied by a parent or legal guardian with valid identification. Proper documentation may be required.
+</div>
+
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-grid">
+      <div>
+        <h4>Hemingway Notary</h4>
+        <p>Professional mobile and remote online notary services with integrity and care.</p>
+      </div>
+
+      <div class="footer-links">
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#ron">Online Notary</a>
+        <a href="#book">Book</a>
+        <a href="#contact">Contact</a>
+      </div>
+
+      <div>
+        <p>© 2026 Hemingway Notary. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+<script>
+function getLocationWeather(){
+
+
+  if(navigator.geolocation){
+    navigator.geolocation.getCurrentPosition(
+      fetchWeather,
+      () => fallbackWeather(),
+      { timeout: 5000 }
+    );
+  } else {
+    fallbackWeather();
+  }
+}
+
+function fallbackWeather(){
+  fetchWeather({coords:{latitude:40.99, longitude:-75.19}});
+}
+
+async function fetchWeather(position){
+  const lat = position.coords.latitude;
+  const lon = position.coords.longitude;
+
+  try{
+    const res = await fetch(
+      `https://api.open-meteo.com/v1/forecast?latitude=${lat}&longitude=${lon}&current=temperature_2m,weathercode,windspeed&daily=weathercode,temperature_2m_max,temperature_2m_min&timezone=auto`
+    );
+
+    if(!res.ok) throw new Error("API failed");
+
+    const data = await res.json();
+
+    if(!data || !data.current) throw new Error("Missing weather");
+
+// CURRENT WEATHER
+let tempC = data.current.temperature_2m;
+const wind = data.current.windspeed;
+const code = data.current.weathercode;
+
+    let temp = Math.round((tempC * 9/5) + 32);
+    let unit = "°F";
+
+    let desc="Clear";
+    let icon="☀️";
+
+    if(code > 2){ desc="Cloudy"; icon="☁️"; }
+    if(code > 50){ desc="Rain"; icon="🌧️"; }
+    if(code > 70){ desc="Snow"; icon="❄️"; }
+
+    document.getElementById("temp").innerHTML = temp + unit;
+    document.getElementById("desc").innerHTML = desc;
+    document.getElementById("weatherIcon").innerHTML = icon;
+
+    // SMART LOGIC
+    let primaryText = "";
+    let primaryLink = "";
+    let secondaryText = "";
+    let secondaryLink = "";
+    let advice = "";
+    let bg = "linear-gradient(135deg,#5f2392,#7b33ba,#b88752)";
+
+    if(temp <= 35 || code >= 70){
+      advice = "Cold or snow — Online Notary Recommended";
+      primaryText = "💻 Book Consultation";
+      primaryLink = "https://calendly.com/hemingwaynotaries/consultation?back=1&month=2026-03";
+      secondaryText = "📞 Call for Mobile";
+      secondaryLink = "tel:+15708440014";
+      bg = "linear-gradient(135deg,#1e3c72,#2a5298)";
+    }
+
+    else if(code >= 50){
+      advice = "Rainy weather — Online Notary Recommended";
+      primaryText = "💻 Book Consultation";
+      primaryLink = "https://calendly.com/hemingwaynotaries/consultation?back=1&month=2026-03";
+      secondaryText = "📞 Call for Mobile";
+      secondaryLink = "tel:+15708440014";
+      bg = "linear-gradient(135deg,#4b79a1,#283e51)";
+    }
+
+    else if(wind >= 20){
+      advice = "Windy conditions — Online Notary Recommended";
+      primaryText = "💻 Book Consultation";
+      primaryLink = "https://calendly.com/hemingwaynotaries/consultation?back=1&month=2026-03";
+      secondaryText = "📞 Call for Mobile";
+      secondaryLink = "tel:+15708440014";
+    }
+
+    else if(temp >= 80){
+      advice = "Hot weather — Mobile service available";
+      primaryText = "📞 Call or Text Mobile";
+      primaryLink = "tel:+15708440014";
+      secondaryText = "💻 Book Online Instead";
+      secondaryLink = "https://calendly.com/hemingwaynotaries/consultation?back=1&month=2026-03";
+    }
+
+    else{
+      advice = "Perfect weather — Mobile Notary Available";
+      primaryText = "📞 Call or Text Mobile";
+      primaryLink = "tel:+15708440014";
+      secondaryText = "💻 Book Online Instead";
+      secondaryLink = "https://calendly.com/hemingwaynotaries/consultation?back=1&month=2026-03";
+    }
+
+    // APPLY UI
+    document.getElementById("advice").innerHTML = advice + "<br><span style='font-size:14px;'>⚡ Book now before today's slots fill</span>";
+
+    const primaryBtn = document.getElementById("primaryBtn");
+    const secondaryBtn = document.getElementById("secondaryBtn");
+
+    primaryBtn.innerHTML = primaryText;
+    primaryBtn.href = primaryLink;
+
+    secondaryBtn.innerHTML = secondaryText;
+    secondaryBtn.href = secondaryLink;
+
+
+
+
+    document.getElementById("weatherBox").style.background = bg;
+
+    // FORECAST
+    const days = data.daily;
+    const forecastEl = document.getElementById("forecast");
+
+    forecastEl.innerHTML = "";
+
+    for(let i = 0; i < 7; i++){
+      let max = Math.round((days.temperature_2m_max[i] * 9/5) + 32);
+      let min = Math.round((days.temperature_2m_min[i] * 9/5) + 32);
+      let code = days.weathercode[i];
+
+      let icon = "☀️";
+      if(code > 2) icon = "☁️";
+      if(code > 50) icon = "🌧️";
+      if(code > 70) icon = "❄️";
+
+      let dayName = new Date(days.time[i]).toLocaleDateString("en-US", { weekday: "short" });
+
+      forecastEl.innerHTML += `
+        <div style="min-width:85px;padding:14px;border-radius:18px;background:rgba(255,255,255,0.18);text-align:center;">
+          <div>${dayName}</div>
+          <div style="font-size:24px">${icon}</div>
+          <div><strong>${max}°</strong></div>
+          <div style="opacity:.7">${min}°</div>
+        </div>
+      `;
+    }
+
+  } catch (error) {
+    console.log("Weather error:", error);
+
+    document.getElementById("temp").innerHTML = "72°F";
+    document.getElementById("desc").innerHTML = "Partly Cloudy";
+    document.getElementById("weatherIcon").innerHTML = "⛅";
+    document.getElementById("advice").innerHTML = "Weather unavailable — booking still available";
+  }
+}
+// CHECK IF USER RETURNED AFTER PAYMENT
+const params = new URLSearchParams(window.location.search);
+
+if(params.get("paid") === "true"){
+  setTimeout(() => {
+  alert("✅ Deposit received! Now choose your appointment time.");
+
+  window.location.href = "https://calendly.com/hemingwaynotaries/consultation?back=1&month=2026-03";
+
+}, 500);
+}
+
+// START
+getLocationWeather();
+function handleMobileClick(e){
+  e.preventDefault();
+  document.getElementById("depositPopup").style.display = "flex";
+}
+
+function closePopup(){
+  document.getElementById("depositPopup").style.display = "none";
+}
+
+function continueBooking(){
+  window.location.href = "https://buy.stripe.com/4gMaEQ47o6pqdXRfgrg3600";
+}
+</script>
+<!-- POPUP GOES HERE -->
+<div id="depositPopup" style="
+  display:none;
+  position:fixed;
+  top:0;
+  left:0;
+  width:100%;
+  height:100%;
+  background:rgba(0,0,0,.6);
+  z-index:9999;
+  align-items:center;
+  justify-content:center;
+">
+
+  <div style="
+    background:#fff;
+    padding:30px;
+    border-radius:20px;
+    max-width:400px;
+    width:90%;
+    text-align:center;
+    box-shadow:0 20px 50px rgba(0,0,0,.3);
+  ">
+
+    <h3 style="margin-top:0;color:#5f2392;">Mobile Appointment Policy</h3>
+
+    <p style="color:#444;font-weight:600;">
+  A $20 deposit is required for mobile appointments.<br><br>
+  Would you like to continue booking?
+</p>
+
+    <div style="display:flex;gap:10px;justify-content:center;margin-top:20px;flex-wrap:wrap;">
+
+      <button onclick="continueBooking()" class="btn"
+        style="background:linear-gradient(135deg,#5f2392,#b88752);color:#fff;">
+        Yes, Continue
+      </button>
+
+      <button onclick="closePopup()" class="btn"
+        style="background:#eee;color:#333;">
+        Cancel
+      </button>
+
+    </div>
+
+  </div>
+</div>
+<a href="https://calendly.com/hemingwaynotaries"
+style="
+position:fixed;
+bottom:20px;
+right:20px;
+background:linear-gradient(135deg,#5f2392,#b88752);
+color:#fff;
+padding:14px 20px;
+border-radius:50px;
+font-weight:900;
+box-shadow:0 10px 25px rgba(0,0,0,.25);
+z-index:9999;
+text-decoration:none;">
+📅 Book Now
+</a>
+
+<a href="sms:+15708440014"
+style="
+position:fixed;
+bottom:80px;
+right:20px;
+background:#25D366;
+color:#fff;
+padding:14px 20px;
+border-radius:50px;
+font-weight:900;
+box-shadow:0 10px 25px rgba(0,0,0,.25);
+z-index:9999;
+text-decoration:none;">
+💬 Text Us
+</a>
+</body>
+</html>
